@@ -1,0 +1,9 @@
+/node_modules
+/dist
+/test-results
+/tsbuild
+/docs/superpowers/
+/.idea
+
+# Development docs, kept locally
+dev-docs/
